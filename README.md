@@ -33,12 +33,17 @@ const ramazan = {
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,prisma,docker,git,github,gitlab,vscode&perline=10" alt="Backend and tools" />
 </p>
 
-### `$ git log --graph`
+### `$ git push`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Roma0114/Roma0114/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Roma0114/Roma0114/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-</picture>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Roma0114/Roma0114/main/assets/terminal.svg" alt="Terminal: git push" />
+</p>
+
+### `$ cat /dev/urandom`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Roma0114/Roma0114/main/assets/code-rain.svg" alt="Falling code" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d5a47,100:1f2d25&height=110&section=footer" alt="" />
